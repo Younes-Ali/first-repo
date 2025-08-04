@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    width: 70%;
+    height: 65%;
+    background-image: url('./assist/images/WhatsApp\ Image\ 2025-07-24\ at\ 12.30.40\ PM.jpeg');
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+}
+
+.mask{
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.29);
+}
+
+.up{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    align-items: center;
+    padding: 2rem;
+
+    
+}
+
+img{
+    width: 3rem;
+    background: white;
+}
+
+h1{
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    color: white;
+    font-size: 3rem;
+
+}
+
+.down{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    justify-content: end;
+    align-items: end;
+}
+
+.down div{
+    width: 40%;
+    height: 60%;
+    color: white;
+    font-size: 1.5rem;
+}
+
